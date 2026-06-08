@@ -1,0 +1,6 @@
+# Google OAuth 2.0 and OpenID Connect (OIDC) Authentication Client Libraries
+google-auth==2.29.0
+google-auth-oauthlib==1.2.0
+
+# HTTP Client for executing the downstream API gateway calls
+requests==2.31.0

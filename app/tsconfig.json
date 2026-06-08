@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",                          /* Modern ECMAScript target */
+    "module": "NodeNext",                        /* Required for clean ESM resolution */
+    "moduleResolution": "NodeNext",
+    "outDir": "./dist",                          /* Compilation output location */
+    "rootDir": "./src",                          /* Source folder */
+    
+    /* Strictness & Security checks */
+    "strict": true,                              /* Enable all strict type-checking options */
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "noUnusedLocals": true,                      /* Guard against dead code */
+    "noUnusedParameters": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    
+    /* Interoperability */
+    "esModuleInterop": true,                      /* Emits extra JavaScript to ease importing CommonJS modules */
+    "skipLibCheck": true,                        /* Skip type checking of declaration files (.d.ts) */
+    "forceConsistentCasingInFileNames": true     /* Disallow inconsistently-cased references to the same file */
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
